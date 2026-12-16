@@ -51,6 +51,23 @@ I enjoy building practical projects, learning new technologies, and solving prob
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 
+---
+
+## 🌍 Open Source Contributions
+
+### W3C – World Wide Web Consortium
+
+Contributing to the W3C `browser-specs` project.
+
+- [PR #2743 – Add automatic discovery of WebGL extensions](https://github.com/w3c/browser-specs/pull/2743) — **Merged**
+- [PR #2754 – Improve CI lint workflow with automatic fixes](https://github.com/w3c/browser-specs/pull/2754) — **Merged**
+
+## 🎓 Education
+
+- **Degree:** B.Tech in Computer Science and Engineering
+- **Expected Graduation:** 2027
+- **Open Source:** Contributor at W3C
+
 ## Featured Projects
 
 ### 🔹 Event Aggregator
