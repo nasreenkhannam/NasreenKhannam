@@ -61,7 +61,7 @@ Contributing to the W3C `browser-specs` project.
 
 - [PR #2743 – Add automatic discovery of WebGL extensions](https://github.com/w3c/browser-specs/pull/2743) — **Merged**
 - [PR #2754 – Improve CI lint workflow with automatic fixes](https://github.com/w3c/browser-specs/pull/2754) — **Merged**
-
+- [W3C browser-specs PR #2769](https://github.com/w3c/browser-specs/pull/2769)  – **Merged**.
 ## 🎓 Education
 
 - **Degree:** B.Tech in Computer Science and Engineering
