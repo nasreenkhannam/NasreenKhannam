@@ -53,15 +53,18 @@ I enjoy building practical projects, learning new technologies, and solving prob
 
 ---
 
-## 🌍 Open Source Contributions
 
-### W3C – World Wide Web Consortium
+## Open Source Contributions
 
-Contributing to the W3C `browser-specs` project.
+### W3C – Browser Specifications
 
-- [PR #2743 – Add automatic discovery of WebGL extensions](https://github.com/w3c/browser-specs/pull/2743) — **Merged**
-- [PR #2754 – Improve CI lint workflow with automatic fixes](https://github.com/w3c/browser-specs/pull/2754) — **Merged**
-- [W3C browser-specs PR #2769](https://github.com/w3c/browser-specs/pull/2769)  – **Merged**.
+- **[PR #2743](https://github.com/w3c/browser-specs/pull/2743)** – Added automatic discovery of WebGL extensions from the Khronos registry.
+- **[PR #2754](https://github.com/w3c/browser-specs/pull/2754)** – Improved CI lint workflows with automatic fixes.
+- **[PR #2769](https://github.com/w3c/browser-specs/pull/2769)** – Added validation for W3C Editor's Draft URLs, including security checks and regression tests.
+
+All three contributions were merged into the W3C browser-specs repository.
+
+
 ## 🎓 Education
 
 - **Degree:** B.Tech in Computer Science and Engineering
